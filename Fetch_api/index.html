@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EJERCICIOS FETCH API</title>
+    <style>
+        /* Casi nada de CSS — solo para ordenar un poco */
+        body {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 1.5rem 1rem;
+            font-family: sans-serif;
+        }
+
+        h1, h2 {
+            margin: 0.5rem 0 0.3rem 0;
+        }
+        h1 { font-size: 1.6rem; }
+        h2 { font-size: 1.2rem; margin-top: 1.2rem; }
+
+        /* grupos en línea */
+        .grupo {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.4rem;
+            margin: 0.3rem 0;
+        }
+
+        input {
+            padding: 0.3rem 0.6rem;
+            font-size: 0.95rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            flex: 1 1 160px;
+            min-width: 120px;
+        }
+
+        button {
+            padding: 0.3rem 0.9rem;
+            font-size: 0.9rem;
+            border: 1px solid #aaa;
+            border-radius: 4px;
+            background: #eee;
+            cursor: pointer;
+        }
+
+        .caja {
+            margin-top: 0.4rem;
+            padding: 0.3rem 0.6rem;
+            border-left: 3px solid #aaa;
+            background: #f7f7f7;
+            border-radius: 3px;
+            min-height: 1.6rem;
+            font-size: 0.95rem;
+        }
+
+        .caja:empty {
+            display: none;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #ddd;
+            margin: 1.2rem 0 0.3rem 0;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>EJERCICIOS FETCH API</h1>
+
+    <!-- POKÉMON -->
+    <h2>Pokémon</h2>
+    <div class="grupo">
+        <input type="text" id="nombrePokemon" placeholder="Ingrese el nombre del Pokémon" />
+        <button onclick="BuscarPokemon()">Buscar Pokémon</button>
+        <button onclick="ListarPokemones()">Listar Pokémon</button>
+    </div>
+    <div id="listaPokemones" class="caja"></div>
+
+    <!-- CONSULTA RUC -->
+    <h2>Consulta RUC</h2>
+    <div class="grupo">
+        <input type="text" id="ruc" placeholder="Ingrese RUC" />
+        <button onclick="getRuc()">Consultar RUC</button>
+    </div>
+    <div id="resultadoRuc" class="caja"></div>
+
+    <!-- CONSULTA DNI -->
+    <h2>Consulta DNI</h2>
+    <div class="grupo">
+        <input type="text" id="dni" placeholder="Ingrese DNI" />
+        <button onclick="getDni()">Consultar DNI</button>
+    </div>
+    <div id="resultadoDni" class="caja"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
